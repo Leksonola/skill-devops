@@ -1,0 +1,33 @@
+# Dependencies
+node_modules
+
+# Debug / Logs
+npm-debug.log*
+logs
+*.log
+coverage
+.nyc_output
+
+# Git / GitHub
+.git
+.github
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor settings
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Project-specific files
+README.md
+tests/
+jest.config.js
+.eslintrc*
+
